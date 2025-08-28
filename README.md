@@ -1,0 +1,1 @@
+# somos-ops-core-stack
