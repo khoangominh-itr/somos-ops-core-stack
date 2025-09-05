@@ -1,0 +1,23 @@
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+.tmp
+!aws-exports/*
+
+# Go workspace
+vendor
+
+# Taskfile
+.task
+
+infra/keys/*

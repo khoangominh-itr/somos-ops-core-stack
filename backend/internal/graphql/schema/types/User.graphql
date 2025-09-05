@@ -1,0 +1,17 @@
+type User
+ {
+  """
+  The unique identifier for the user.
+  """
+  id: ID!
+
+  """
+  The fist name of user
+  """
+  firstName: String
+
+  """
+  The last name of user
+  """
+  lastName: String
+}

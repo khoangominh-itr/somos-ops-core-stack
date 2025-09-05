@@ -1,0 +1,24 @@
+version: "3"
+
+tasks:
+  install:
+    cmd: npm install
+
+  package:
+    cmd: npx cdk synth
+    env:
+      CDK_STAGE: "{{.STAGE}}"
+
+  deploy:
+    deps:
+      - package
+    cmd: npx cdk deploy {{.STACK}}
+    env:
+      CDK_STAGE: "{{.STAGE}}"
+
+  deploy:all:
+    deps:
+      - package
+    cmd: npx cdk deploy --all
+    env:
+      CDK_STAGE: "{{.STAGE}}"

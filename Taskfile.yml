@@ -1,0 +1,19 @@
+version: "3"
+
+includes:
+  # backend:
+  #   taskfile: ./backend/Taskfile.yml
+  #   dir: $PWD/backend
+  #   vars:
+  #     STAGE: '{{default "dev" .STAGE}}'
+
+  cdk:
+    taskfile: ./infra/Taskfile.yml
+    dir: $PWD/infra
+    vars:
+      STAGE: '{{default "dev" .STAGE}}'
+
+tasks:
+  build:
+    cmds:
+      - task: backend:build-go

@@ -1,0 +1,7 @@
+extend type Query {
+  """
+  Fetches the currently logged-in user. The currentUser query is useful for retrieving linked
+  objects associated with the user, such as a Device.
+  """
+  me: User! @function(name: "somos-teck-backend-${stage}-graphql")
+}

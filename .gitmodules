@@ -1,0 +1,7 @@
+[submodule "backend"]
+	path = backend
+	url = git@github.com:ITR-vietnam/quayside_traders-motion_audio-backend-api.git
+[submodule "docs"]
+	path = docs
+	url = git@github.com:ITR-vietnam/quayside_traders-motion-doc-docs_hub.git
+

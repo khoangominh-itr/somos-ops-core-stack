@@ -1,0 +1,14 @@
+directive @function(name: String!, region: String) on FIELD_DEFINITION
+
+directive @batch(size: Int!) on FIELD_DEFINITION
+
+directive @aws_subscribe(mutations: [String]) on FIELD_DEFINITION
+
+directive @js(file: String!) on FIELD_DEFINITION
+
+directive @aws_cognito_user_pools(
+  cognito_groups: [String]
+) on FIELD_DEFINITION | OBJECT
+
+directive @aws_iam on FIELD_DEFINITION | OBJECT
+
